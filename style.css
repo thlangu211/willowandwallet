@@ -34,3 +34,6 @@ footer.site{max-width:1080px;margin:0 auto;padding:30px 20px;color:var(--muted);
 @media(max-width:760px){.product{grid-template-columns:1fr}header.site nav a{margin-left:10px}}
 
 .intro { font-size: .85rem; color: #80878D; margin-top: -.4rem; }
+
+footer.site .small, .note { font-size: .8rem; color: #80878D; }
+.policies section { margin-bottom: 1.5rem; }
